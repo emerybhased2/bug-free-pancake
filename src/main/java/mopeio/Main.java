@@ -55,6 +55,9 @@ public class Main {
         Files.createDirectories(dir);
         Files.write(dir.resolve("client.js"), originalClient);
         new AccountServer(new ShopCatalog(), new RegionList(originalClient)).mount(server);
+        mopeio.assets.AssetStore store = new mopeio.assets.AssetStore(dir, java.util.List.of(
+                new mopeio.assets.ArchiveSource(stamp), new mopeio.assets.LiveSource()));
+        new WorldApi(new mopeio.render.SpriteLoader(store), dir).mount(server);
         server.setExecutor(java.util.concurrent.Executors.newFixedThreadPool(8));
         server.start();
         GameServer game = new GameServer(7020);
