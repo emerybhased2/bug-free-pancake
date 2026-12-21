@@ -1,111 +1,983 @@
 {
-  "_note": "Skins seeded from URLs present in the 2020 Arquivo.pt captures. priceCoins and deals are null/empty: no archived source states them.",
-  "skins": [
+ "_note": "Original catalog for this project's own game. All names, palettes, tiers and prices are invented design values.",
+ "skins": [
+  {
+   "id": "pebblemouse-starter",
+   "animal": "pebblemouse",
+   "name": "Plain Pebblemouse",
+   "collection": "Starter",
+   "tier": 0,
+   "palette": [
+    "#9aa5b1",
+    "#5c6773"
+   ],
+   "priceCoins": 0
+  },
+  {
+   "id": "mossback-starter",
+   "animal": "mossback",
+   "name": "Plain Mossback",
+   "collection": "Starter",
+   "tier": 0,
+   "palette": [
+    "#9aa5b1",
+    "#5c6773"
+   ],
+   "priceCoins": 0
+  },
+  {
+   "id": "lanternmoth-starter",
+   "animal": "lanternmoth",
+   "name": "Plain Lantern Moth",
+   "collection": "Starter",
+   "tier": 0,
+   "palette": [
+    "#9aa5b1",
+    "#5c6773"
+   ],
+   "priceCoins": 0
+  },
+  {
+   "id": "thornboar-starter",
+   "animal": "thornboar",
+   "name": "Plain Thornboar",
+   "collection": "Starter",
+   "tier": 0,
+   "palette": [
+    "#9aa5b1",
+    "#5c6773"
+   ],
+   "priceCoins": 0
+  },
+  {
+   "id": "glimmerfin-starter",
+   "animal": "glimmerfin",
+   "name": "Plain Glimmerfin",
+   "collection": "Starter",
+   "tier": 0,
+   "palette": [
+    "#9aa5b1",
+    "#5c6773"
+   ],
+   "priceCoins": 0
+  },
+  {
+   "id": "tidewhale-starter",
+   "animal": "tidewhale",
+   "name": "Plain Tidewhale",
+   "collection": "Starter",
+   "tier": 0,
+   "palette": [
+    "#9aa5b1",
+    "#5c6773"
+   ],
+   "priceCoins": 0
+  },
+  {
+   "id": "dunecrab-starter",
+   "animal": "dunecrab",
+   "name": "Plain Dune Crab",
+   "collection": "Starter",
+   "tier": 0,
+   "palette": [
+    "#9aa5b1",
+    "#5c6773"
+   ],
+   "priceCoins": 0
+  },
+  {
+   "id": "sandviper-starter",
+   "animal": "sandviper",
+   "name": "Plain Sand Viper",
+   "collection": "Starter",
+   "tier": 0,
+   "palette": [
+    "#9aa5b1",
+    "#5c6773"
+   ],
+   "priceCoins": 0
+  },
+  {
+   "id": "frostfox-starter",
+   "animal": "frostfox",
+   "name": "Plain Frostfox",
+   "collection": "Starter",
+   "tier": 0,
+   "palette": [
+    "#9aa5b1",
+    "#5c6773"
+   ],
+   "priceCoins": 0
+  },
+  {
+   "id": "pebblemouse-meadow",
+   "animal": "pebblemouse",
+   "name": "Clover Pebblemouse",
+   "collection": "Meadow",
+   "tier": 2,
+   "palette": [
+    "#7bd36b",
+    "#2f7d32"
+   ],
+   "priceCoins": 250
+  },
+  {
+   "id": "mossback-meadow",
+   "animal": "mossback",
+   "name": "Clover Mossback",
+   "collection": "Meadow",
+   "tier": 2,
+   "palette": [
+    "#7bd36b",
+    "#2f7d32"
+   ],
+   "priceCoins": 250
+  },
+  {
+   "id": "lanternmoth-meadow",
+   "animal": "lanternmoth",
+   "name": "Clover Lantern Moth",
+   "collection": "Meadow",
+   "tier": 2,
+   "palette": [
+    "#7bd36b",
+    "#2f7d32"
+   ],
+   "priceCoins": 250
+  },
+  {
+   "id": "thornboar-meadow",
+   "animal": "thornboar",
+   "name": "Clover Thornboar",
+   "collection": "Meadow",
+   "tier": 2,
+   "palette": [
+    "#7bd36b",
+    "#2f7d32"
+   ],
+   "priceCoins": 250
+  },
+  {
+   "id": "glimmerfin-meadow",
+   "animal": "glimmerfin",
+   "name": "Clover Glimmerfin",
+   "collection": "Meadow",
+   "tier": 2,
+   "palette": [
+    "#7bd36b",
+    "#2f7d32"
+   ],
+   "priceCoins": 250
+  },
+  {
+   "id": "tidewhale-meadow",
+   "animal": "tidewhale",
+   "name": "Clover Tidewhale",
+   "collection": "Meadow",
+   "tier": 2,
+   "palette": [
+    "#7bd36b",
+    "#2f7d32"
+   ],
+   "priceCoins": 250
+  },
+  {
+   "id": "dunecrab-meadow",
+   "animal": "dunecrab",
+   "name": "Clover Dune Crab",
+   "collection": "Meadow",
+   "tier": 2,
+   "palette": [
+    "#7bd36b",
+    "#2f7d32"
+   ],
+   "priceCoins": 250
+  },
+  {
+   "id": "sandviper-meadow",
+   "animal": "sandviper",
+   "name": "Clover Sand Viper",
+   "collection": "Meadow",
+   "tier": 2,
+   "palette": [
+    "#7bd36b",
+    "#2f7d32"
+   ],
+   "priceCoins": 250
+  },
+  {
+   "id": "frostfox-meadow",
+   "animal": "frostfox",
+   "name": "Clover Frostfox",
+   "collection": "Meadow",
+   "tier": 2,
+   "palette": [
+    "#7bd36b",
+    "#2f7d32"
+   ],
+   "priceCoins": 250
+  },
+  {
+   "id": "pebblemouse-tideline",
+   "animal": "pebblemouse",
+   "name": "Ripple Pebblemouse",
+   "collection": "Tideline",
+   "tier": 3,
+   "palette": [
+    "#4fc3f7",
+    "#01579b"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "mossback-tideline",
+   "animal": "mossback",
+   "name": "Ripple Mossback",
+   "collection": "Tideline",
+   "tier": 3,
+   "palette": [
+    "#4fc3f7",
+    "#01579b"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "lanternmoth-tideline",
+   "animal": "lanternmoth",
+   "name": "Ripple Lantern Moth",
+   "collection": "Tideline",
+   "tier": 3,
+   "palette": [
+    "#4fc3f7",
+    "#01579b"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "thornboar-tideline",
+   "animal": "thornboar",
+   "name": "Ripple Thornboar",
+   "collection": "Tideline",
+   "tier": 3,
+   "palette": [
+    "#4fc3f7",
+    "#01579b"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "glimmerfin-tideline",
+   "animal": "glimmerfin",
+   "name": "Ripple Glimmerfin",
+   "collection": "Tideline",
+   "tier": 3,
+   "palette": [
+    "#4fc3f7",
+    "#01579b"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "tidewhale-tideline",
+   "animal": "tidewhale",
+   "name": "Ripple Tidewhale",
+   "collection": "Tideline",
+   "tier": 3,
+   "palette": [
+    "#4fc3f7",
+    "#01579b"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "dunecrab-tideline",
+   "animal": "dunecrab",
+   "name": "Ripple Dune Crab",
+   "collection": "Tideline",
+   "tier": 3,
+   "palette": [
+    "#4fc3f7",
+    "#01579b"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "sandviper-tideline",
+   "animal": "sandviper",
+   "name": "Ripple Sand Viper",
+   "collection": "Tideline",
+   "tier": 3,
+   "palette": [
+    "#4fc3f7",
+    "#01579b"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "frostfox-tideline",
+   "animal": "frostfox",
+   "name": "Ripple Frostfox",
+   "collection": "Tideline",
+   "tier": 3,
+   "palette": [
+    "#4fc3f7",
+    "#01579b"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "pebblemouse-dunes",
+   "animal": "pebblemouse",
+   "name": "Mirage Pebblemouse",
+   "collection": "Dunes",
+   "tier": 3,
+   "palette": [
+    "#f0c36b",
+    "#a56a1f"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "mossback-dunes",
+   "animal": "mossback",
+   "name": "Mirage Mossback",
+   "collection": "Dunes",
+   "tier": 3,
+   "palette": [
+    "#f0c36b",
+    "#a56a1f"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "lanternmoth-dunes",
+   "animal": "lanternmoth",
+   "name": "Mirage Lantern Moth",
+   "collection": "Dunes",
+   "tier": 3,
+   "palette": [
+    "#f0c36b",
+    "#a56a1f"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "thornboar-dunes",
+   "animal": "thornboar",
+   "name": "Mirage Thornboar",
+   "collection": "Dunes",
+   "tier": 3,
+   "palette": [
+    "#f0c36b",
+    "#a56a1f"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "glimmerfin-dunes",
+   "animal": "glimmerfin",
+   "name": "Mirage Glimmerfin",
+   "collection": "Dunes",
+   "tier": 3,
+   "palette": [
+    "#f0c36b",
+    "#a56a1f"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "tidewhale-dunes",
+   "animal": "tidewhale",
+   "name": "Mirage Tidewhale",
+   "collection": "Dunes",
+   "tier": 3,
+   "palette": [
+    "#f0c36b",
+    "#a56a1f"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "dunecrab-dunes",
+   "animal": "dunecrab",
+   "name": "Mirage Dune Crab",
+   "collection": "Dunes",
+   "tier": 3,
+   "palette": [
+    "#f0c36b",
+    "#a56a1f"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "sandviper-dunes",
+   "animal": "sandviper",
+   "name": "Mirage Sand Viper",
+   "collection": "Dunes",
+   "tier": 3,
+   "palette": [
+    "#f0c36b",
+    "#a56a1f"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "frostfox-dunes",
+   "animal": "frostfox",
+   "name": "Mirage Frostfox",
+   "collection": "Dunes",
+   "tier": 3,
+   "palette": [
+    "#f0c36b",
+    "#a56a1f"
+   ],
+   "priceCoins": 500
+  },
+  {
+   "id": "pebblemouse-frostbite",
+   "animal": "pebblemouse",
+   "name": "Rime Pebblemouse",
+   "collection": "Frostbite",
+   "tier": 4,
+   "palette": [
+    "#e3f2fd",
+    "#64b5f6"
+   ],
+   "priceCoins": 1000
+  },
+  {
+   "id": "mossback-frostbite",
+   "animal": "mossback",
+   "name": "Rime Mossback",
+   "collection": "Frostbite",
+   "tier": 4,
+   "palette": [
+    "#e3f2fd",
+    "#64b5f6"
+   ],
+   "priceCoins": 1000
+  },
+  {
+   "id": "lanternmoth-frostbite",
+   "animal": "lanternmoth",
+   "name": "Rime Lantern Moth",
+   "collection": "Frostbite",
+   "tier": 4,
+   "palette": [
+    "#e3f2fd",
+    "#64b5f6"
+   ],
+   "priceCoins": 1000
+  },
+  {
+   "id": "thornboar-frostbite",
+   "animal": "thornboar",
+   "name": "Rime Thornboar",
+   "collection": "Frostbite",
+   "tier": 4,
+   "palette": [
+    "#e3f2fd",
+    "#64b5f6"
+   ],
+   "priceCoins": 1000
+  },
+  {
+   "id": "glimmerfin-frostbite",
+   "animal": "glimmerfin",
+   "name": "Rime Glimmerfin",
+   "collection": "Frostbite",
+   "tier": 4,
+   "palette": [
+    "#e3f2fd",
+    "#64b5f6"
+   ],
+   "priceCoins": 1000
+  },
+  {
+   "id": "tidewhale-frostbite",
+   "animal": "tidewhale",
+   "name": "Rime Tidewhale",
+   "collection": "Frostbite",
+   "tier": 4,
+   "palette": [
+    "#e3f2fd",
+    "#64b5f6"
+   ],
+   "priceCoins": 1000
+  },
+  {
+   "id": "dunecrab-frostbite",
+   "animal": "dunecrab",
+   "name": "Rime Dune Crab",
+   "collection": "Frostbite",
+   "tier": 4,
+   "palette": [
+    "#e3f2fd",
+    "#64b5f6"
+   ],
+   "priceCoins": 1000
+  },
+  {
+   "id": "sandviper-frostbite",
+   "animal": "sandviper",
+   "name": "Rime Sand Viper",
+   "collection": "Frostbite",
+   "tier": 4,
+   "palette": [
+    "#e3f2fd",
+    "#64b5f6"
+   ],
+   "priceCoins": 1000
+  },
+  {
+   "id": "frostfox-frostbite",
+   "animal": "frostfox",
+   "name": "Rime Frostfox",
+   "collection": "Frostbite",
+   "tier": 4,
+   "palette": [
+    "#e3f2fd",
+    "#64b5f6"
+   ],
+   "priceCoins": 1000
+  },
+  {
+   "id": "pebblemouse-lantern-festival",
+   "animal": "pebblemouse",
+   "name": "Ember Pebblemouse",
+   "collection": "Lantern Festival",
+   "tier": 5,
+   "palette": [
+    "#ff9e40",
+    "#6a1b9a"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "mossback-lantern-festival",
+   "animal": "mossback",
+   "name": "Ember Mossback",
+   "collection": "Lantern Festival",
+   "tier": 5,
+   "palette": [
+    "#ff9e40",
+    "#6a1b9a"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "lanternmoth-lantern-festival",
+   "animal": "lanternmoth",
+   "name": "Ember Lantern Moth",
+   "collection": "Lantern Festival",
+   "tier": 5,
+   "palette": [
+    "#ff9e40",
+    "#6a1b9a"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "thornboar-lantern-festival",
+   "animal": "thornboar",
+   "name": "Ember Thornboar",
+   "collection": "Lantern Festival",
+   "tier": 5,
+   "palette": [
+    "#ff9e40",
+    "#6a1b9a"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "glimmerfin-lantern-festival",
+   "animal": "glimmerfin",
+   "name": "Ember Glimmerfin",
+   "collection": "Lantern Festival",
+   "tier": 5,
+   "palette": [
+    "#ff9e40",
+    "#6a1b9a"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "tidewhale-lantern-festival",
+   "animal": "tidewhale",
+   "name": "Ember Tidewhale",
+   "collection": "Lantern Festival",
+   "tier": 5,
+   "palette": [
+    "#ff9e40",
+    "#6a1b9a"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "dunecrab-lantern-festival",
+   "animal": "dunecrab",
+   "name": "Ember Dune Crab",
+   "collection": "Lantern Festival",
+   "tier": 5,
+   "palette": [
+    "#ff9e40",
+    "#6a1b9a"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "sandviper-lantern-festival",
+   "animal": "sandviper",
+   "name": "Ember Sand Viper",
+   "collection": "Lantern Festival",
+   "tier": 5,
+   "palette": [
+    "#ff9e40",
+    "#6a1b9a"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "frostfox-lantern-festival",
+   "animal": "frostfox",
+   "name": "Ember Frostfox",
+   "collection": "Lantern Festival",
+   "tier": 5,
+   "palette": [
+    "#ff9e40",
+    "#6a1b9a"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "pebblemouse-sunburst",
+   "animal": "pebblemouse",
+   "name": "Sunbeam Pebblemouse",
+   "collection": "Sunburst",
+   "tier": 5,
+   "palette": [
+    "#ffe082",
+    "#ef6c00"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "mossback-sunburst",
+   "animal": "mossback",
+   "name": "Sunbeam Mossback",
+   "collection": "Sunburst",
+   "tier": 5,
+   "palette": [
+    "#ffe082",
+    "#ef6c00"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "lanternmoth-sunburst",
+   "animal": "lanternmoth",
+   "name": "Sunbeam Lantern Moth",
+   "collection": "Sunburst",
+   "tier": 5,
+   "palette": [
+    "#ffe082",
+    "#ef6c00"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "thornboar-sunburst",
+   "animal": "thornboar",
+   "name": "Sunbeam Thornboar",
+   "collection": "Sunburst",
+   "tier": 5,
+   "palette": [
+    "#ffe082",
+    "#ef6c00"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "glimmerfin-sunburst",
+   "animal": "glimmerfin",
+   "name": "Sunbeam Glimmerfin",
+   "collection": "Sunburst",
+   "tier": 5,
+   "palette": [
+    "#ffe082",
+    "#ef6c00"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "tidewhale-sunburst",
+   "animal": "tidewhale",
+   "name": "Sunbeam Tidewhale",
+   "collection": "Sunburst",
+   "tier": 5,
+   "palette": [
+    "#ffe082",
+    "#ef6c00"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "dunecrab-sunburst",
+   "animal": "dunecrab",
+   "name": "Sunbeam Dune Crab",
+   "collection": "Sunburst",
+   "tier": 5,
+   "palette": [
+    "#ffe082",
+    "#ef6c00"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "sandviper-sunburst",
+   "animal": "sandviper",
+   "name": "Sunbeam Sand Viper",
+   "collection": "Sunburst",
+   "tier": 5,
+   "palette": [
+    "#ffe082",
+    "#ef6c00"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "frostfox-sunburst",
+   "animal": "frostfox",
+   "name": "Sunbeam Frostfox",
+   "collection": "Sunburst",
+   "tier": 5,
+   "palette": [
+    "#ffe082",
+    "#ef6c00"
+   ],
+   "priceCoins": 2500
+  },
+  {
+   "id": "pebblemouse-midwinter",
+   "animal": "pebblemouse",
+   "name": "Holly Pebblemouse",
+   "collection": "Midwinter",
+   "tier": 6,
+   "palette": [
+    "#ef5350",
+    "#1b5e20"
+   ],
+   "priceCoins": 5000
+  },
+  {
+   "id": "mossback-midwinter",
+   "animal": "mossback",
+   "name": "Holly Mossback",
+   "collection": "Midwinter",
+   "tier": 6,
+   "palette": [
+    "#ef5350",
+    "#1b5e20"
+   ],
+   "priceCoins": 5000
+  },
+  {
+   "id": "lanternmoth-midwinter",
+   "animal": "lanternmoth",
+   "name": "Holly Lantern Moth",
+   "collection": "Midwinter",
+   "tier": 6,
+   "palette": [
+    "#ef5350",
+    "#1b5e20"
+   ],
+   "priceCoins": 5000
+  },
+  {
+   "id": "thornboar-midwinter",
+   "animal": "thornboar",
+   "name": "Holly Thornboar",
+   "collection": "Midwinter",
+   "tier": 6,
+   "palette": [
+    "#ef5350",
+    "#1b5e20"
+   ],
+   "priceCoins": 5000
+  },
+  {
+   "id": "glimmerfin-midwinter",
+   "animal": "glimmerfin",
+   "name": "Holly Glimmerfin",
+   "collection": "Midwinter",
+   "tier": 6,
+   "palette": [
+    "#ef5350",
+    "#1b5e20"
+   ],
+   "priceCoins": 5000
+  },
+  {
+   "id": "tidewhale-midwinter",
+   "animal": "tidewhale",
+   "name": "Holly Tidewhale",
+   "collection": "Midwinter",
+   "tier": 6,
+   "palette": [
+    "#ef5350",
+    "#1b5e20"
+   ],
+   "priceCoins": 5000
+  },
+  {
+   "id": "dunecrab-midwinter",
+   "animal": "dunecrab",
+   "name": "Holly Dune Crab",
+   "collection": "Midwinter",
+   "tier": 6,
+   "palette": [
+    "#ef5350",
+    "#1b5e20"
+   ],
+   "priceCoins": 5000
+  },
+  {
+   "id": "sandviper-midwinter",
+   "animal": "sandviper",
+   "name": "Holly Sand Viper",
+   "collection": "Midwinter",
+   "tier": 6,
+   "palette": [
+    "#ef5350",
+    "#1b5e20"
+   ],
+   "priceCoins": 5000
+  },
+  {
+   "id": "frostfox-midwinter",
+   "animal": "frostfox",
+   "name": "Holly Frostfox",
+   "collection": "Midwinter",
+   "tier": 6,
+   "palette": [
+    "#ef5350",
+    "#1b5e20"
+   ],
+   "priceCoins": 5000
+  }
+ ],
+ "deals": [
+  {
+   "id": "starter-pack",
+   "name": "Starter Pack",
+   "items": [
     {
-      "id": "mouse-1",
-      "animal": "mouse",
-      "name": "Mouse skin 1",
-      "image": "skins/land/mouse/1/mouse.png",
-      "priceCoins": null
+     "skinId": "pebblemouse-meadow",
+     "coins": 0
     },
     {
-      "id": "mouse-2",
-      "animal": "mouse",
-      "name": "Mouse skin 2",
-      "image": "skins/land/mouse/2/mouse.png",
-      "priceCoins": null
+     "skinId": "glimmerfin-tideline",
+     "coins": 0
     },
     {
-      "id": "dragon-1",
-      "animal": "dragon",
-      "name": "Dragon skin 1",
-      "image": "skins/land/dragon/1/dragon.png",
-      "priceCoins": null
+     "skinId": "dunecrab-dunes",
+     "coins": 0
     },
     {
-      "id": "tigershark",
-      "animal": "shark",
-      "name": "Tiger Shark",
-      "image": "skins/ocean/shark/1/tigershark.png",
-      "priceCoins": null
-    },
-    {
-      "id": "hammerhead",
-      "animal": "shark",
-      "name": "Hammerhead",
-      "image": "skins/ocean/shark/2/hammerhead.png",
-      "priceCoins": null
-    },
-    {
-      "id": "giantscorpion",
-      "animal": "scorpion",
-      "name": "Giant Scorpion",
-      "image": "skins/desert/scorpion/1/giantscorpion.png",
-      "priceCoins": null
-    },
-    {
-      "id": "snowman",
-      "animal": "snowman",
-      "name": "Snowman",
-      "image": "skins/arctic/snowman/snowman.png",
-      "priceCoins": null
-    },
-    {
-      "id": "shrimp",
-      "animal": "shrimp",
-      "name": "Shrimp",
-      "image": "skins/shrimp.png",
-      "priceCoins": null
-    },
-    {
-      "id": "turkey-full",
-      "animal": "turkey",
-      "name": "Turkey (full)",
-      "image": "assets/s/1/skins/forest/turkey/0/turkey_full.png",
-      "priceCoins": null
-    },
-    {
-      "id": "turkey-baked",
-      "animal": "turkey",
-      "name": "Baked turkey",
-      "image": "assets/s/1/skins/forest/turkey/turkeybaked.png",
-      "priceCoins": null
-    },
-    {
-      "id": "turkey-leg",
-      "animal": "turkey",
-      "name": "Turkey leg",
-      "image": "assets/s/1/skins/forest/turkey/turkeyleg.png",
-      "priceCoins": null
-    },
-    {
-      "id": "pumpkin-pie",
-      "animal": "turkey",
-      "name": "Pumpkin pie",
-      "image": "assets/s/1/skins/forest/turkey/pumpkinpie.png",
-      "priceCoins": null
-    },
-    {
-      "id": "whitegiraffe",
-      "animal": "giraffe",
-      "name": "White giraffe",
-      "image": "assets/s/1/skins/forest/whitegiraffe/1/giraffe.png",
-      "priceCoins": null
-    },
-    {
-      "id": "giraffe-family-white",
-      "animal": "giraffe",
-      "name": "White giraffe family",
-      "image": "assets/s/1/skins/forest/whitegiraffe/2/giraffe_family.png",
-      "priceCoins": null
-    },
-    {
-      "id": "giraffe-family",
-      "animal": "giraffe",
-      "name": "Giraffe family",
-      "image": "assets/s/1/skins/land/giraffe/3/giraffe_family.png",
-      "priceCoins": null
+     "skinId": null,
+     "coins": 100
     }
-  ],
-  "deals": []
+   ],
+   "priceCoins": 1000
+  },
+  {
+   "id": "frostbite-set",
+   "name": "Frostbite Set",
+   "items": [
+    {
+     "skinId": "pebblemouse-frostbite",
+     "coins": 0
+    },
+    {
+     "skinId": "mossback-frostbite",
+     "coins": 0
+    },
+    {
+     "skinId": "lanternmoth-frostbite",
+     "coins": 0
+    },
+    {
+     "skinId": "thornboar-frostbite",
+     "coins": 0
+    },
+    {
+     "skinId": "glimmerfin-frostbite",
+     "coins": 0
+    },
+    {
+     "skinId": "tidewhale-frostbite",
+     "coins": 0
+    },
+    {
+     "skinId": "dunecrab-frostbite",
+     "coins": 0
+    },
+    {
+     "skinId": "sandviper-frostbite",
+     "coins": 0
+    },
+    {
+     "skinId": "frostfox-frostbite",
+     "coins": 0
+    }
+   ],
+   "priceCoins": 6300
+  },
+  {
+   "id": "lantern-bundle",
+   "name": "Lantern Festival Bundle",
+   "items": [
+    {
+     "skinId": "lanternmoth-lantern-festival",
+     "coins": 0
+    },
+    {
+     "skinId": "thornboar-lantern-festival",
+     "coins": 0
+    },
+    {
+     "skinId": "pebblemouse-lantern-festival",
+     "coins": 0
+    },
+    {
+     "skinId": null,
+     "coins": 250
+    }
+   ],
+   "priceCoins": 5620
+  },
+  {
+   "id": "midwinter-crate",
+   "name": "Midwinter Crate",
+   "items": [
+    {
+     "skinId": "frostfox-midwinter",
+     "coins": 0
+    },
+    {
+     "skinId": "mossback-midwinter",
+     "coins": 0
+    },
+    {
+     "skinId": "tidewhale-midwinter",
+     "coins": 0
+    },
+    {
+     "skinId": null,
+     "coins": 500
+    }
+   ],
+   "priceCoins": 9750
+  }
+ ]
 }

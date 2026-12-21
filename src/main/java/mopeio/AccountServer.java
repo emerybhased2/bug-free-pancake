@@ -18,6 +18,7 @@ import java.util.concurrent.ConcurrentHashMap;
  *   GET  /api/account?id=                account state
  *   POST /api/dev/grant?id=&coins=       dev-only: add coins
  *   POST /api/shop/buy?id=&skin=         buy a skin (409 if its price is unknown or coins are short)
+ *   POST /api/shop/deal?id=&deal=        buy a deal: grants every skin and coin item in it
  */
 public final class AccountServer {
     private static final Gson GSON = new Gson();
@@ -53,6 +54,17 @@ public final class AccountServer {
                     else if (a.ownedSkins.contains(skin.get().id())) send(ex, 409, Map.of("error", "already owned"));
                     else if (a.coins < skin.get().priceCoins()) send(ex, 409, Map.of("error", "not enough coins"));
                     else { a.coins -= skin.get().priceCoins(); a.ownedSkins.add(skin.get().id()); send(ex, 200, a); }
+                });
+                case "POST /api/shop/deal" -> account(ex, q).ifPresent(a -> {
+                    var deal = shop.deal(q.getOrDefault("deal", ""));
+                    if (deal.isEmpty()) { send(ex, 404, Map.of("error", "unknown deal")); return; }
+                    if (a.coins < deal.get().priceCoins()) { send(ex, 409, Map.of("error", "not enough coins")); return; }
+                    a.coins -= deal.get().priceCoins();
+                    for (DealItem it : deal.get().items()) {
+                        if (it.skinId() != null) a.ownedSkins.add(it.skinId());
+                        a.coins += it.coins();
+                    }
+                    send(ex, 200, a);
                 });
                 default -> json(ex, 404, Map.of("error", "not found"));
             }
