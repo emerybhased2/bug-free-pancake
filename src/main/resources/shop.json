@@ -1,0 +1,111 @@
+{
+  "_note": "Skins seeded from URLs present in the 2020 Arquivo.pt captures. priceCoins and deals are null/empty: no archived source states them.",
+  "skins": [
+    {
+      "id": "mouse-1",
+      "animal": "mouse",
+      "name": "Mouse skin 1",
+      "image": "skins/land/mouse/1/mouse.png",
+      "priceCoins": null
+    },
+    {
+      "id": "mouse-2",
+      "animal": "mouse",
+      "name": "Mouse skin 2",
+      "image": "skins/land/mouse/2/mouse.png",
+      "priceCoins": null
+    },
+    {
+      "id": "dragon-1",
+      "animal": "dragon",
+      "name": "Dragon skin 1",
+      "image": "skins/land/dragon/1/dragon.png",
+      "priceCoins": null
+    },
+    {
+      "id": "tigershark",
+      "animal": "shark",
+      "name": "Tiger Shark",
+      "image": "skins/ocean/shark/1/tigershark.png",
+      "priceCoins": null
+    },
+    {
+      "id": "hammerhead",
+      "animal": "shark",
+      "name": "Hammerhead",
+      "image": "skins/ocean/shark/2/hammerhead.png",
+      "priceCoins": null
+    },
+    {
+      "id": "giantscorpion",
+      "animal": "scorpion",
+      "name": "Giant Scorpion",
+      "image": "skins/desert/scorpion/1/giantscorpion.png",
+      "priceCoins": null
+    },
+    {
+      "id": "snowman",
+      "animal": "snowman",
+      "name": "Snowman",
+      "image": "skins/arctic/snowman/snowman.png",
+      "priceCoins": null
+    },
+    {
+      "id": "shrimp",
+      "animal": "shrimp",
+      "name": "Shrimp",
+      "image": "skins/shrimp.png",
+      "priceCoins": null
+    },
+    {
+      "id": "turkey-full",
+      "animal": "turkey",
+      "name": "Turkey (full)",
+      "image": "assets/s/1/skins/forest/turkey/0/turkey_full.png",
+      "priceCoins": null
+    },
+    {
+      "id": "turkey-baked",
+      "animal": "turkey",
+      "name": "Baked turkey",
+      "image": "assets/s/1/skins/forest/turkey/turkeybaked.png",
+      "priceCoins": null
+    },
+    {
+      "id": "turkey-leg",
+      "animal": "turkey",
+      "name": "Turkey leg",
+      "image": "assets/s/1/skins/forest/turkey/turkeyleg.png",
+      "priceCoins": null
+    },
+    {
+      "id": "pumpkin-pie",
+      "animal": "turkey",
+      "name": "Pumpkin pie",
+      "image": "assets/s/1/skins/forest/turkey/pumpkinpie.png",
+      "priceCoins": null
+    },
+    {
+      "id": "whitegiraffe",
+      "animal": "giraffe",
+      "name": "White giraffe",
+      "image": "assets/s/1/skins/forest/whitegiraffe/1/giraffe.png",
+      "priceCoins": null
+    },
+    {
+      "id": "giraffe-family-white",
+      "animal": "giraffe",
+      "name": "White giraffe family",
+      "image": "assets/s/1/skins/forest/whitegiraffe/2/giraffe_family.png",
+      "priceCoins": null
+    },
+    {
+      "id": "giraffe-family",
+      "animal": "giraffe",
+      "name": "Giraffe family",
+      "image": "assets/s/1/skins/land/giraffe/3/giraffe_family.png",
+      "priceCoins": null
+    }
+  ],
+  "deals": []
+}

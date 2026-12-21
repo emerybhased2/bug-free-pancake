@@ -50,6 +50,11 @@ public class Main {
         final String stamp = ts;
         HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", port), 0);
         server.createContext("/", ex -> serve(ex, dir, stamp));
+        byte[] originalClient = Files.exists(dir.resolve("client.js")) ? Files.readAllBytes(dir.resolve("client.js"))
+                : fetch(replayUrl(stamp, SITE + "client.js")).body();
+        Files.createDirectories(dir);
+        Files.write(dir.resolve("client.js"), originalClient);
+        new AccountServer(new ShopCatalog(), new RegionList(originalClient)).mount(server);
         server.setExecutor(java.util.concurrent.Executors.newFixedThreadPool(8));
         server.start();
         GameServer game = new GameServer(7020);
