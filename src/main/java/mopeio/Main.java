@@ -50,7 +50,11 @@ public class Main {
         final String stamp = ts;
         HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", port), 0);
         server.createContext("/", ex -> serve(ex, dir, stamp));
+        server.setExecutor(java.util.concurrent.Executors.newFixedThreadPool(8));
         server.start();
+        GameServer game = new GameServer(7020);
+        game.start();
+        new MasterServer(7500, game).start();
         System.out.println("Serving on http://localhost:" + port + "/  (Ctrl+C to stop)");
     }
 
@@ -83,13 +87,15 @@ public class Main {
             Path file = dir.resolve(path.substring(1)).normalize();
             if (!file.startsWith(dir.normalize())) { ex.sendResponseHeaders(403, -1); return; }
             if (!Files.isRegularFile(file)) {
-                String q = ex.getRequestURI().getRawQuery();
-                HttpResponse<byte[]> r = fetch(replayUrl(ts, SITE + path.substring(1) + (q == null ? "" : "?" + q)));
+                // Query strings are cache-busters (client.js?x=<now>); with them Arquivo.pt can answer with a
+                // different archived build, so always look the file up by path only.
+                HttpResponse<byte[]> r = fetch(replayUrl(ts, SITE + path.substring(1)));
                 if (r.statusCode() != 200) { ex.sendResponseHeaders(404, -1); return; }
                 Files.createDirectories(file.getParent());
                 Files.write(file, r.body());
             }
             byte[] data = Files.readAllBytes(file);
+            if (path.equals("/client.js")) data = ClientPatcher.patch(data); // point the client at our Java servers
             ex.getResponseHeaders().set("Content-Type", type(file.toString()));
             ex.sendResponseHeaders(200, data.length);
             ex.getResponseBody().write(data);
